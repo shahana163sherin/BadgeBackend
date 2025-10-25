@@ -1,0 +1,30 @@
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.db
+*.opendb
+
+# Rider
+.idea/
+
+# Resharper
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+
+# Others
+*.log
+ 
